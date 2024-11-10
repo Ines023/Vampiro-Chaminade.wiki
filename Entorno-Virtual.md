@@ -2,7 +2,9 @@
 
 Antes de subir nada a la web, es importante desarrollar la aplicación en local y asegurar su correcto funcionamiento.  
 
-Para ello, utilizaremos un **entorno virtual** que nos permitirá gestionar los paquetes necesarios de forma ordenada y controlada. Este entorno actúa como un espacio en nuestro ordenador donde solo tendremos instaladas las dependencias necesarias para nuestra aplicación.
+Para ello, utilizaremos un **entorno virtual** que nos permitirá gestionar los paquetes necesarios de forma ordenada y controlada. Este entorno actúa como un espacio en nuestro ordenador donde solo tendremos instaladas las dependencias justas y necesarias para nuestra aplicación.
+
+Más tarde la app se desplegará en un contenedor. Similar a una máquina virtual pero más simple, un "mini-ordenador falso", que tendrá instalado lo justo y necesario para ejecutar la app. El paralelismo con nuestro entorno virtual es claro.
 
 ---
 
@@ -62,7 +64,7 @@ Si se instalan nuevas dependencias o se actualizan las existentes, puedes actual
 ```sh
 pip freeze > requirements.txt
 ```
-Esto asegura que cualquier persona que desee ejecutar tu aplicación en el futuro tenga las mismas dependencias instaladas.
+Esto asegura que cualquier persona que desee ejecutar la aplicación en el futuro tenga las mismas dependencias instaladas.
 
 ### ⏳ Desactivar el Entorno Virtual
 Cuando hayas terminado de trabajar, puedes desactivar el entorno virtual con el siguiente comando:
@@ -85,4 +87,3 @@ Esto eliminará todos los paquetes instalados y liberará espacio en tu sistema.
 - **Documentar las dependencias:** Mantén el archivo requirements.txt actualizado para facilitar la instalación de dependencias a otros desarrolladores.
 - **Revisar las dependencias regularmente:** Mantener las bibliotecas actualizadas puede ayudar a prevenir vulnerabilidades de seguridad.
 
-Con este conjunto de instrucciones y buenas prácticas, estarás listo para desarrollar tu aplicación Flask en un entorno virtual de manera efectiva y ordenada.
