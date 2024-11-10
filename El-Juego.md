@@ -4,9 +4,12 @@
 
 ## 🌙 Introducción
 
-**El Juego del Vampiro** es una dinámica de estrategia y astucia que se desarrolla en el **Colegio Mayor Chaminade**.  
+En el **Juego del Vampiro** la estrategia y astucia son clave.  
 
-Este juego, que se lleva a cabo a lo largo varias semanas en torno a Halloween, coexiste con el desarrollo de la vida cotidiana en el Colegio Mayor. En este, los jugadores asumen el rol de vampiros en una caza frenética donde el objetivo es "seguir con vida".
+Este juego, que se lleva a cabo durante varias semanas en torno a Halloween en el **Colegio Mayor Chaminade**, coexiste con la vida cotidiana del nuestro Mayor. Los jugadores asumen el rol de vampiros en una caza frenética donde el objetivo es "seguir con vida".
+
+Para una explicación más detallada de las normas aquí tienes el PDF de 2024-25:  
+[Normas 2024-25.pdf](https://github.com/user-attachments/files/17692927/Normas.2024-25.pdf)
 
 ## 🎭 Ambientación
 
@@ -28,17 +31,17 @@ Durante el juego, los jugadores pueden morir de las siguientes maneras:
 ### 1. Asesinato
 - **Descripción:** La forma principal de perder.  
 Un vampiro debe dar un beso sobre la piel de su víctima sin ser visto por otros vampiros vivos y dentro del recinto del CMU Chaminade.
-- **Consecuencia:** Si el asesinato es válido, la víctima pasa su objetivo al vampiro que lo ha asesinado y se retira del juego.
+- **Consecuencia:** Si el asesinato es válido, el asesino hereda el objetivo de su víctima y el muerto se retira del juego.
 
 ### 2. Duelo de Medianoche
 - **Descripción:** Si hay disputas sobre la validez de un asesinato, se puede recurrir a un duelo para resolver el conflicto.
-- **Mecánica:** El ganador se elige aleatoriamente a través de la app.
+- **Mecánica:** El ganador se elige aleatoriamente a través de la app. Hay tiempo límite para llegar a un acuerdo, se especifica mejor en el PDF.
 
 ### 3. Inanición
 - **Descripción:** Si un jugador no logra matar a ninguna víctima en el plazo de una semana, muere de inanición.
 
 ### 4. Suicidio
-- **Descripción:** Los jugadores que no puedan continuar en el juego pueden retirarse, y su víctima se reasigna a su asesino.
+- **Descripción:** Los jugadores que no quieran continuar en el juego pueden retirarse, y su víctima se reasigna a su asesino.
 
 ## 📱 El Papel de la App
 
@@ -56,6 +59,3 @@ Esta automatización hace que la experiencia sea más fluida y emocionante, aseg
 ---
 
 ¡Prepárate para la aventura! El juego del vampiro comienza pronto. ¿Tienes lo que se necesita para sobrevivir?  
-Si quieres ver las normas publicadas en 2023-24 puedes consultar este documento.
-
-[Normas Vampiro 2023-24.pdf](https://github.com/user-attachments/files/17669292/Normas.Vampiro.2023-24.pdf)
