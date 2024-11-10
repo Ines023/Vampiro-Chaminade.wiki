@@ -9,9 +9,9 @@
 
 ## Desarrollo en local
 - Preparación previa
-  - [Copia el proyecto](Forkea el repositorio)
-  - [Inicia el venv](Entorno Virtual)
-  - [Añade la configuración](Configuración para desarrollo)
+  - [Copia el proyecto](Forkea-el-repositorio)
+  - [Inicia el venv](Entorno-Virtual)
+  - [Añade la configuración](Configuración-para-desarrollo)
 
 ## Despliegue
 - 
