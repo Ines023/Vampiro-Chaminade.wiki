@@ -3,7 +3,7 @@
 - [Bienvenida](Home)
 
 ## Introducción
-- [Sobre el Juego](Sobre-la-App)
+- [Sobre el Juego](El-Juego)
 - [Aplicación: web vs local](Requerimientos)
 - [Contenido del repositorio](Organizacion-general-del-respositorio)
 
