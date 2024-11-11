@@ -4,7 +4,7 @@
 
 ## Introducción
 - [Sobre el Juego](El-Juego)
-- [Aplicaciones web](Sobre-las-Aplicaciones-Web)
+- [Sobre Internet](Sobre-la-Web)
 - [Contenido del repositorio](Organización-general-del-repositorio)
 
 ## Desarrollo en local
