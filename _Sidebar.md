@@ -4,7 +4,7 @@
 
 ## Introducción
 - [Sobre el Juego](El-Juego)
-- [Aplicación: web vs local](Requerimientos)
+- [Aplicación: web vs local](Sobre-Aplicaciones-Web)
 - [Contenido del repositorio](Organizacion-general-del-respositorio)
 
 ## Desarrollo en local
