@@ -5,7 +5,7 @@
 ## Introducción
 - [Sobre el Juego](El-Juego)
 - [Aplicaciones web](Sobre-las-Aplicaciones-Web)
-- [Contenido del repositorio](Organizacion-general-del-respositorio)
+- [Contenido del repositorio](Organización-general-del-respositorio)
 
 ## Desarrollo en local
 - Preparación previa
