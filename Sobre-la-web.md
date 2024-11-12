@@ -9,10 +9,10 @@ Te vas a encargar de **supervisar la infraestructura web** y qué menos que ente
 
 **¿Los esenciales para que no te quemes?**
 > Aunque recomiendo leerlo todo porque es chulísimo.
-- [Introducción a Internet](#💻-introducción-a-internet) : Párrafo introductorio.
-- [Internet: Divide y Conquistarás](#🌍-internet-divide-y-conquistarás)
-- [Niveles de Red](#🔄-niveles-de-red)
-- [Protocolos de Red](#🔌-protocolos-de-red) : Introducción y de los ejemplos los niveles 6 y 7.
+- [Introducción a Internet](#-introducción-a-internet) : Párrafo introductorio.
+- [Internet: Divide y Conquistarás](#-internet-divide-y-conquistarás)
+- [Niveles de Red](#-niveles-de-red)
+- [Protocolos de Red](#-protocolos-de-red) : Introducción y de los ejemplos los niveles 6 y 7.
 
 
 
