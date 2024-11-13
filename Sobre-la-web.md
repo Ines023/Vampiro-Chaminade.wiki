@@ -31,15 +31,17 @@ Imagina que en tu ordenador tienes todo tipo de archivos: fotos, PDFs, aplicacio
 En este esquema vemos varios conceptos que vamos a introducir:
 
 #### Sistemas Finales
-- **Definición:** Cualquier ordenador con una dirección IP conectado a la red.
+- Cualquier ordenador con una dirección IP conectado a la red.  
 
-#### Servidores
-- **Definición:** Ordenadores que almacenan y proporcionan recursos y servicios a otros ordenadores en la red.
-- **Ejemplos comunes:** Servidores web, servidores de correo, servidores de archivos.
+**Tipos**:
 
-#### Clientes
-- **Definición:** Dispositivos que acceden a los recursos y servicios proporcionados por los servidores. Los clientes son los dispositivos que utilizamos diariamente para navegar por Internet, enviar correos electrónicos, ver videos en streaming, etc.
-- **Ejemplos comunes:** Ordenadores de escritorio, portátiles, móviles, Smart TVs, impresoras...
+##### Servidores
+- Ordenadores que almacenan y proporcionan recursos y servicios a otros ordenadores en la red.
+> **Ejemplos comunes:** Servidores web, servidores de correo, servidores de archivos.
+
+##### Clientes
+- Dispositivos que acceden a los recursos y servicios proporcionados por los servidores. Los clientes son los dispositivos que utilizamos diariamente para navegar por Internet, enviar correos electrónicos, ver videos en streaming, etc.
+> **Ejemplos comunes:** Ordenadores de escritorio, portátiles, móviles, Smart TVs, impresoras...
 
 #### Dispositivos que Dirigen el Tráfico de Datos
 
@@ -96,14 +98,14 @@ Supongamos que quieres ver una película en **Netflix**:
 1. **Abres tu navegador** (Google Chrome, Mozilla Firefox, etc.)
     > Tu navegador no es más que una herramienta para abrir archivos, pero también te permite acceder a sitios web.
 
-        ```markdown
-        Hagamos un experimento:
-        - Haz click derecho en un PDF.
-        - Da en "Abrir con" y escoge Google Chrome / tu navegador habitual.
-        - En la barra de búsqueda, observa como hay una dirección. En este caso local, en tu disco duro, la carpeta donde tengas guardado ese PDF.
+```
+Hagamos un experimento:
+- Haz click derecho en un PDF.
+- Da en "Abrir con" y escoge Google Chrome / tu navegador habitual.
+- En la barra de búsqueda, observa como hay una dirección. En este caso local, en tu disco duro, la carpeta donde tengas guardado ese PDF.
 
-        Puedes hacer lo mismo con fotos, vídeos...
-        ```
+Puedes hacer lo mismo con fotos, vídeos...
+```
 3. **Busca "netflix.com"** en tu navegador.
     > Este es un **dominio**. Es mucho más fácil recordar esa dirección, esas palabras, que una dirección IP.
 5. Tu ordenador conecta con un **servidor DNS** que te devuelve la dirección IP correspondiente.
@@ -122,32 +124,32 @@ Supongamos que quieres ver una película en **Netflix**:
 Este proceso se puede dividir en varias capas según el **modelo OSI**, que organiza las funciones de la red en siete capas:
 
 ### 1. **Capa Física**
-- **Función:** Transmite y recibe señales a través de un medio físico (cable, fibra óptica, etc.).
-- **Ejemplo:** Un cable que transmite 0s y 1s entre ordenadores.
+- **Función:** Transmite y recibe señales a través de un medio físico (cable, fibra óptica, etc.).  
+_Un cable que transmite 0s y 1s entre ordenadores._
 
 ### 2. **Capa de Enlace de Datos**
-- **Función:** Asegura la transferencia de datos sin errores entre dispositivos conectados directamente.
-- **Ejemplo:** Un punto de acceso Wi-Fi.
+- **Función:** Asegura la transferencia de datos sin errores entre dispositivos conectados directamente.  
+_Un punto de acceso Wi-Fi._
 
 ### 3. **Capa de Red**
-- **Función:** Maneja la dirección y el encaminamiento de los datos.
-- **Ejemplo:** Un router que decide por dónde enviar los datos para llegar a su destino.
+- **Función:** Maneja la dirección y el encaminamiento de los datos.  
+_Un router que decide por dónde enviar los datos para llegar a su destino._
 
 ### 4. **Capa de Transporte**
-- **Función:** Proporciona transferencia de datos confiable y recuperación de errores.
-- **Ejemplo:** TCP (Protocolo de Control de Transmisión) asegura que los datos lleguen completos y en orden.
+- **Función:** Proporciona transferencia de datos confiable y recuperación de errores.  
+_TCP (Protocolo de Control de Transmisión) asegura que los datos lleguen completos y en orden._
 
 ### 5. **Capa de Sesión**
-- **Función:** Gestiona y controla las conexiones entre computadoras.
-- **Ejemplo:** Mantener una sesión abierta para una videollamada.
+- **Función:** Gestiona y controla las conexiones entre computadoras.  
+_Mantener una sesión abierta para una videollamada._
 
 ### 6. **Capa de Presentación**
-- **Función:** Traduce los datos entre el formato de la red y el formato que puede usar una aplicación. También comprime y cifra los datos.
-- **Ejemplo:** Convertir datos cifrados en texto legible.
+- **Función:** Traduce los datos entre el formato de la red y el formato que puede usar una aplicación. También comprime y cifra los datos.  
+_Convertir datos cifrados en texto legible._
 
 ### 7. **Capa de Aplicación**
-- **Función:** Proporciona servicios de red a las aplicaciones del usuario final.
-- **Ejemplo:** Un navegador web que permite acceder a páginas de Internet.
+- **Función:** Proporciona servicios de red a las aplicaciones del usuario final.  
+_Un navegador web que permite acceder a páginas de Internet._
 
 ---
 ## 📨 Cómo Preparamos un Mensaje: Añadir y Quitar Cabeceras
