@@ -7,7 +7,7 @@
 - [Sobre Internet](sobre-la-Web)
 
 ## Desarrollo de Aplicaciones Web
-- [Presentación de la sección](presentacion-del-desarrollo-de-apps-web)
+- [Presentación de la sección](presentación-del-desarrollo-de-apps-web)
 - [Introducción](introducción-al-desarrollo-de-apps-web)
 ### Configuración de entorno
 - [Configura el entorno virtual](entorno-virtual)
