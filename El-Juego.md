@@ -29,19 +29,19 @@ Al inicio de cada ronda, llamada **NOCHE**, a cada jugador se le asigna un compa
 Durante el juego, los jugadores pueden morir de las siguientes maneras:
 
 ### 1. Asesinato
-- **Descripción:** La forma principal de perder.  
+- La forma principal de perder.  
 Un vampiro debe dar un beso sobre la piel de su víctima sin ser visto por otros vampiros vivos y dentro del recinto del CMU Chaminade.
-- **Consecuencia:** Si el asesinato es válido, el asesino hereda el objetivo de su víctima y el muerto se retira del juego.
+> **Consecuencia:** Si el asesinato es válido, el asesino hereda el objetivo de su víctima y el muerto se retira del juego.
 
 ### 2. Duelo de Medianoche
-- **Descripción:** Si hay disputas sobre la validez de un asesinato, se puede recurrir a un duelo para resolver el conflicto.
-- **Mecánica:** El ganador se elige aleatoriamente a través de la app. Hay tiempo límite para llegar a un acuerdo, se especifica mejor en el PDF.
+- Si hay disputas sobre la validez de un asesinato, se puede recurrir a un duelo para resolver el conflicto.
+> **Mecánica:** El ganador se elige aleatoriamente a través de la app. Hay tiempo límite para llegar a un acuerdo, se especifica mejor en el PDF.
 
 ### 3. Inanición
-- **Descripción:** Si un jugador no logra matar a ninguna víctima en el plazo de una semana, muere de inanición.
+- Si un jugador no logra matar a ninguna víctima en el plazo de una semana, muere de inanición.
 
 ### 4. Suicidio
-- **Descripción:** Los jugadores que no quieran continuar en el juego pueden retirarse, y su víctima se reasigna a su asesino.
+- Los jugadores que no quieran continuar en el juego pueden retirarse, y su víctima se reasigna a su asesino.
 
 ## 📱 El Papel de la App
 
