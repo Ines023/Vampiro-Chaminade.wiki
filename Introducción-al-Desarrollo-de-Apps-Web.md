@@ -1,18 +1,31 @@
 # Introducción al Desarrollo de Aplicaciones Web
 
 Es bueno tener un contexto claro sobre qué es una aplicación web.  
-A medida que avances, te surgirán dudas y no debes perder el tiempo mirando recursos dirigidos a otros tipos de tecnología.
+A medida que avances, te surgirán dudas y no debes perder el tiempo mirando recursos sin saber en qué medida aplican a tu proyecto.
 
-Como hemos comentado en la introducción sobre internet, al acceder a nuestra aplicación web desde un navegador lo que hacemos es "conectarnos al ordenador de otro" (un servidor) que está ejecutando una aplicación.
+Como hemos comentado en la introducción sobre internet, al acceder a nuestra aplicación web desde un navegador lo que hacemos es "conectarnos al ordenador de otro" (un servidor) que está ejecutando la aplicación.
+
+## A qué recursos podemos acceder desde internet:
 
 
-## Ejemplos Prácticos
 
-- En tu ordenador puedes abrir un PDF y en Google puedes buscar libros en PDF y abrirlos.
-- En tu ordenador puedes abrir Word para editar texto y en internet puedes abrir Google Docs.
-- Incluso para el correo electrónico puedes tener instalada una aplicación de escritorio o puedes abrir una app web desde tu navegador.
 
-Esto refuerza la idea de que internet es mucho más cercano a nosotros de lo que parece. Abrimos los mismos archivos y programas de siempre, pero en el ordenador de otro, que nos manda la información por cable de lo que debería mostrarse en nuestra pantalla, aunque el archivo en sí o la ejecución de la app esté en un servidor lejos de nuestro ordenador.
+## Página web vs Aplicación web
+
+Una página web y una aplicación web son conceptos relacionados: ni se incluyen uno a otro ni son mutuamente excluyentes.  
+**No todas las aplicaciones web son páginas web ni todas las páginas web son aplicaciones web.**
+
+### Ejemplos prácticos
+En nuestro ordenador podemos abrir archivos y ejecutar aplicaciones, ahora vamos a "hacerlo en el ordenador de otro". Veamos ejemplos donde contraponer acciones similares en local/en nuestro ordenador y en la web/en el ordenador de otro.
+
+| Local                                                                          | Servidor                                       |
+| ------------------------------------------------------------------------------ | ---------------------------------------------- |
+| Abres un PDF de apuntes que has descargado                                     | Abres un PDF de apuntes que está en el moodle  |
+| Editas un documento en Word                                                    | Editas un documento en Google Docs             |
+| Envías correos desde la app de escritorio "correo" de Microsoft                | Envías correos desde Gmail                     |
+
+
+> Esto refuerza la idea de que internet es mucho más cercano a nosotros de lo que parece. Abrimos los mismos archivos y programas de siempre, pero en el ordenador de otro, que nos manda la información por cable de lo que debería mostrarse en nuestra pantalla, aunque el archivo en sí o la ejecución de la app esté en un servidor lejos de nuestro salón.
 
 ## Distintos Recursos en Internet
 
