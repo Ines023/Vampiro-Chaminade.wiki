@@ -9,9 +9,9 @@ Te vas a encargar de **supervisar la infraestructura web** y qué menos que ente
 
 **¿Los esenciales para que no te quemes?**
 > Aunque recomiendo leerlo todo porque es chulísimo.
-- [Introducción a Internet](#-introducción-a-internet) : Párrafo introductorio.
+- [Introducción a Internet](#-introducción-a-internet)
 - [Internet: Divide y Conquistarás](#-internet-divide-y-conquistarás)
-- [Niveles de Red](#-niveles-de-red)
+- [Niveles de Red](#EF%B8%8F-niveles-de-red)
 - [Protocolos de Red](#-protocolos-de-red) : Introducción y de los ejemplos los niveles 6 y 7.
 
 
@@ -22,7 +22,24 @@ Te vas a encargar de **supervisar la infraestructura web** y qué menos que ente
 
 ### 🖧 Internet: Una Red de Ordenadores
 
-Imagina que en tu ordenador tienes todo tipo de archivos: fotos, PDFs, aplicaciones, etc. Si conectásemos varios ordenadores por cable, podríamos crear una **red Ethernet**. Esta red permite que los ordenadores se comuniquen entre ellos e intercambien información.
+Imagina que conectásemos varios ordenadores por cable: podríamos crear una **red Ethernet**.  
+Esta red permite que los ordenadores se comuniquen entre ellos e intercambien información.
+
+### 🖥️🧑🏻‍🤝‍🧑🏻 Arquitectura Cliente/Servidor
+
+Abramos horizontes y dejemos de ver las posibilidades de nuestro ordenador como una máquina independiente.
+
+> Puede que te guste mucho ver pelis, pero a la que te guardes la saga de marvel y la del señor de los anillos en 4K poco más podrás ver. 
+>   
+> Ahora piensa en alguien (Netflix) con un ordenador capaz de guardar esas películas y muchisísimas más. Si conseguimos conectar vuestros ordenadores para que tú puedas ver sus pelis desde tu casa estaremos abriendo todo un mundo de posibilidades cinematográficas.  
+>
+> Vale, puede que no te guste tanto el cine, pero esto es una muestra de lo importante que es la conectividad. Lo importante que es repartirnos tareas.
+
+Nosotros como usuarios podemos conectarnos a una red para obtener servicios, que se basan en la estructura **Cliente-Servidor**.  
+Utilizamos aplicaciones distribuidas: repartimos las tareas entre los ordenadores que dan esos servicios y los que los reciben. El cliente realiza peticiones y el servidor responde.
+
+Por eso aunque servidores y clientes sean todo sistemas finales, su función es tan distinta que tienen características muy diferentes que veremos a continuación. 
+
 
 ### 🧑‍💻 Conceptos Básicos de Redes
 
@@ -33,15 +50,21 @@ En este esquema vemos varios conceptos que vamos a introducir:
 #### Sistemas Finales
 - Cualquier ordenador con una dirección IP conectado a la red.  
 
-**Tipos**:
+- **Tipos**:
 
-##### Servidores
-- Ordenadores que almacenan y proporcionan recursos y servicios a otros ordenadores en la red.
-> **Ejemplos comunes:** Servidores web, servidores de correo, servidores de archivos.
+    ##### Servidores
+    - Ordenadores que almacenan y proporcionan recursos y servicios a otros ordenadores en la red.
+    - Permanecen atentos a peticiones de una multitud de clientes, poseen una gran potencia de cálculo y requieren de mucha seguridad. 
+    > **Ejemplos comunes:** Servidores web, servidores de correo, servidores de archivos.
 
-##### Clientes
-- Dispositivos que acceden a los recursos y servicios proporcionados por los servidores. Los clientes son los dispositivos que utilizamos diariamente para navegar por Internet, enviar correos electrónicos, ver videos en streaming, etc.
-> **Ejemplos comunes:** Ordenadores de escritorio, portátiles, móviles, Smart TVs, impresoras...
+    ##### Clientes
+    - Dispositivos que acceden a los recursos y servicios proporcionados por los servidores.
+    - Los clientes son los dispositivos que utilizamos diariamente para navegar por Internet, enviar correos electrónicos, ver videos en streaming, etc.
+    - Al poder delegar tantas tareas no **requieren** tanta potencia.
+    > _Si quieres hacer cosas básicas y vas a tirar mucho de apps web no te hace falta_  
+    > _Si quieres procesar muchos datos, como renderizar un juego gigante y con gráficos muy buenos, necesitaras mejores componentes_
+    - Suelen ser más económicos, tener una configuración más visual y accesible además de no tener por si solos grandes barreras de seguridad.
+    > **Ejemplos comunes:** Ordenadores de escritorio, portátiles, móviles, Smart TVs, impresoras...
 
 #### Dispositivos que Dirigen el Tráfico de Datos
 
@@ -74,20 +97,40 @@ Es la misma lógica que si en esa red pequeñita inicial te enviase la peli el o
 
 Para organizar el tráfico de datos, **Internet** utiliza un sistema de direcciones IP (Internet Protocol). Cada ordenador conectado a Internet necesita tener una dirección única, similar a cómo cada casa tiene una dirección postal.
 
-A la hora de gestionar los datos y hacer que lleguen a su destino, la red se divide en **niveles**. Esto nos ayuda a mantener todo más ordenado.
+A la hora de gestionar los datos y hacer que lleguen a su destino, dividimos la red en **niveles**.
+Siempre seguiremos pasos muy secuenciales, como una lista de tareas que seguir. Los "niveles" son una forma de separarlos conceptualmente para que nos sea más sencillo comprender y gestionar la red.
+
+> Piensa en la receta de una tarta de cocina. Aunque podamos enumerar todos los pasos del 1 al 10, también hace más fácil entender las distintas fases del proceso si lo dividimos en:
+>
+> - Mezcla de ingredientes
+> - Reposo
+> - Horneado
+> - Decoración
+
+Hay dos modelos principales:
+- El modelo TCP/IP
+- El modelo OSI
 
 ---
 
-## 🧑‍💻 Modelo OSI
+### 🔺 Modelos de Red
 
-> Al enviar información por una red es más sencillo si lo vemos como una lista de tareas que hacer en orden.  
-> Tenemos por tanto modelos, formas de interpretar la red, que hacen nuestro trabajo de organizarla más asequible.
+### 🧑‍💻 Modelo OSI
 
-El **modelo OSI** (Open Systems Interconnection) es un marco conceptual que organiza las funciones de una red en siete capas distintas. Cada capa tiene una función específica y se comunica con las capas adyacentes.
-
-_NOTA: El modelo TCP/IP también es de interés._
+El **modelo OSI** (Open Systems Interconnection) es un marco conceptual que organiza las funciones de una red en siete capas distintas. Cada capa tiene su función específica y se comunica con las capas adyacentes.
 
 ![image](https://github.com/user-attachments/assets/666d20da-526b-4cec-83da-b45a28812640)
+
+### 🧑‍💻 Modelo TCP/IP
+
+El **modelo TCP/IP** tiene un enfoque mucho más práctico que gira en torno a protocolos (pronto veremos qué son).
+
+### 🔄 Relación entre modelos
+
+![image](https://github.com/user-attachments/assets/d5f4732a-ad04-4e85-bf10-79c7d2e934ae)
+
+En esta explicación me centraré en el modelo OSI porque me parece más didáctico. Sin embargo, esto significa que al explicar algunos niveles nos vamos a ver una correlación tan clara con protocolos como la que se ve a través del modelo TCP/IP.
+> En otras palabras, en la práctica algunos de los pasos que daremos para interactuar con apps web cumplirán más de una función de las que ha separado el modelo OSI. Pronto veremos a que me refiero.
 
 ---
 
@@ -119,28 +162,38 @@ Puedes hacer lo mismo con fotos, vídeos...
 
 > Estos últimos tres pasos se repetirán en varias ocasiones para ir cargando datos de vídeo según los veas y reducir el tiempo de espera.
 ---
-## 🔄 Niveles de Red
+## 🎚️ Niveles de Red
 
 Este proceso se puede dividir en varias capas según el **modelo OSI**, que organiza las funciones de la red en siete capas:
 
 ### 1. **Capa Física**
-- **Función:** Transmite y recibe señales a través de un medio físico (cable, fibra óptica, etc.).  
+- **Función:** La transmisión y recepción _en sí_ de señales a través de un medio físico (cable, fibra óptica, etc.).  
 _Un cable que transmite 0s y 1s entre ordenadores._
 
 ### 2. **Capa de Enlace de Datos**
-- **Función:** Asegura la transferencia de datos sin errores entre dispositivos conectados directamente.  
+- **Función:** El _cómo_ se envían y reciben esos datos por el medio físico.
+> Si los enviamos por un cable Ethernet será una corriente eléctrica que cambie el voltaje a lo largo del tiempo mientras que por wifi (radio) serán ondas electromagnéticas...  
+
 _Un punto de acceso Wi-Fi._
 
 ### 3. **Capa de Red**
-- **Función:** Maneja la dirección y el encaminamiento de los datos.  
-_Un router que decide por dónde enviar los datos para llegar a su destino._
+- **Función:** Maneja el encaminamiento de las trazas.
+> Trazas = como llamamos a la info en este nivel. Son los datos que quiere enviar la aplicación + la info que han añadido los pasos de las siguientes capas.
+> Encaminamiento = Decidir por qué sitio tiene que ir una traza en base a la dirección IP del ordenador que la ha mandado.
+> Interfaz = Una dirección IP. Un dispositivo puede tener varias si está conectado a varias subredes, cada una con su propia tecnología de enlace.  
+
+_Un router que decide por qué interfaz enviar los datos para llegar a su destino._
 
 ### 4. **Capa de Transporte**
-- **Función:** Proporciona transferencia de datos confiable y recuperación de errores.  
+- **Función:** Puede aportar una garantía de que llegan todos los paquetes y en orden, además de proteger de errores. 
+> Paquetes = como llamamos a la info en este nivel.  
+
 _TCP (Protocolo de Control de Transmisión) asegura que los datos lleguen completos y en orden._
 
 ### 5. **Capa de Sesión**
 - **Función:** Gestiona y controla las conexiones entre computadoras.  
+> Esta es la capa rara cuyas funciones generalmente se desarrollan entre los protocolos de la capa transporte y los de aplicación.  
+
 _Mantener una sesión abierta para una videollamada._
 
 ### 6. **Capa de Presentación**
@@ -308,18 +361,7 @@ La versión más utilizada de este protocolo es **IPv4**. Soporta unas 4.3 millo
 
 #### 5. **Capa de Sesión (5)**
 
-El modelo OSI la separa conceptualmente las tareas de establecer y mantener una conexión entre dispositivos. Esta capa es importante, pero a menudo se combina con otras capas como la de transporte, como TCP que incluye estas funciones.
-
-**_Ejemplos:_**
-
-##### **NetBIOS (Network Basic Input/Output System)**  
-NetBIOS permite a las aplicaciones en una red local comunicarse utilizando nombres simbólicos en lugar de direcciones de red.
-
-##### **PPTP (Point-to-Point Tunneling Protocol)**  
-PPTP es utilizado para crear conexiones VPN seguras (ahora obsoleto) a través de redes públicas.
-
-##### **SCP (Session Control Protocol)**  
-SCP es utilizado en sistemas de archivos distribuidos NFS para gestionar las sesiones de montaje de sistemas de archivos remotos.
+De esta capa prefiero no dar ejemplos porque no son exclusivos de la misma y puede resultar más confuso.
 
 ---
 
