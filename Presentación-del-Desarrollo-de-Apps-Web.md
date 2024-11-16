@@ -45,8 +45,8 @@ Te dejo un índice general de esta sección y sus subtemas para que puedas profu
    - Automatización y DevOps.
    - Gestión de configuraciones y entornos.
 
-6. **[Contenedores y Docker](#contenedores-y-docker)**
-   - Introducción a Docker y sus ventajas.
+6. **Contenedores y Docker**
+   - [Introducción a contenedores y Docker.](#virtualización,-contenedores-y-docker.)
    - Desplegar aplicaciones en contenedores Docker.
    - Orquestación de contenedores con Kubernetes.
 
