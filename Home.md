@@ -3,7 +3,12 @@
 # 🧛‍♂️ EL VAMPIRO
 Bienvenido a la wiki de la web del **Vampiro Chuminero**.
 
-Aquí **explicaré** un poco cada parte del **programa** para que quienes debáis llevarlo en el futuro tengáis una idea de qué hace cada cosa  
+Aquí **explicaré** tres temas principales:
+- El juego del Vampiro en el Chami.
+- Una intro al Desarrollo Web y todas sus partes.
+- El **programa** en sí que hice yo.
+
+Para que quienes debáis llevarlo en el futuro tengáis una idea de qué hace cada cosa  
 _(e incluso os animéis a forkear el repositorio y añadir cosas)_.
 
 
