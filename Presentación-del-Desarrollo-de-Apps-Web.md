@@ -46,7 +46,7 @@ Te dejo un índice general de esta sección y sus subtemas para que puedas profu
    - Gestión de configuraciones y entornos.
 
 6. **Contenedores y Docker**
-   - [Introducción a contenedores y Docker.](#virtualización,-contenedores-y-docker.)
+   - [Introducción a contenedores y Docker.](virtualización,-contenedores-y-docker.)
    - Desplegar aplicaciones en contenedores Docker.
    - Orquestación de contenedores con Kubernetes.
 
