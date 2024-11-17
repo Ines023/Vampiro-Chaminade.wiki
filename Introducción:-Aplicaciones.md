@@ -98,6 +98,9 @@ Entendamos mejor qué es una aplicación y sus partes a través de modelos comun
 
 Este modelo divide una aplicación en tres componentes principales: Modelo, Vista y Controlador.
 
+<img src="https://github.com/user-attachments/assets/a46e8fde-ce80-4196-a3e5-6d93aa502da8" width=50%>
+
+
 #### 📊 Modelo (Model)
 
 El Modelo es la "traducción" de la situación real a la estructura cuadriculada que necesita un ordenador. Vamos a romper todo en cachitos masticables.  
