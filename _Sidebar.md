@@ -11,7 +11,7 @@
 ## Desarrollo de Aplicaciones Web
 - [Presentación de la sección](presentación-del-desarrollo-de-apps-web)
 ### Introducción
-- [**Aplicaciones** web](Introducción:-Aplicaciones)
+- [**Aplicaciones** web](https://github.com/Ines023/Vampiro-Chaminade/wiki/Introducci%C3%B3n:-Aplicaciones)
 - [Aplicaciones **web**](sobre-la-Web)
 ### Configuración de entorno
 - [Configura el entorno virtual](entorno-virtual)
