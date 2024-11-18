@@ -27,7 +27,7 @@ Con estos servicios hablamos de:
 
 ### 🛠️ Controladores (Drivers)
 
-Los **controladores **son programas generalmente **desarrollados por el fabricante de un dispositivo**.
+Los **controladores** son programas generalmente **desarrollados por el fabricante de un dispositivo**.
 
 > Sin embargo, si se usa un estándar publicado al hacer la electrónica se pueden usar drivers ya desarrollados por otras compañías, como Microsoft.  
 
@@ -95,7 +95,9 @@ Según dónde se ejecutan:
 
 Entendamos mejor qué es una aplicación y sus partes a través de modelos comunes.
 
-> **NOTA ANTES DE EMPEZAR:** Con "Lógica" me referiré a toma de decisiones. Piensa en algoritmos, estos gráficos. Si p entonces q. Si eres programador y necesitas una implementación para entender un concepto piensa en "if, while, for, switch..."
+> **NOTA ANTES DE EMPEZAR:** Con "Lógica" me referiré a toma de decisiones. Piensa en algoritmos, estos gráficos.  
+> . <img src="https://github.com/user-attachments/assets/e1cdc9ec-6473-4aaa-8dc2-f5692609665e" width=10%>  
+> Si p entonces q. Si eres programador y necesitas una implementación para entender un concepto piensa en "if, while, for, switch..."
 
 ### 🗂️ Modelo-Vista-Controlador (MVC)
 
@@ -104,9 +106,9 @@ Este modelo divide una aplicación en tres componentes principales: Modelo, Vist
 <img src="https://github.com/user-attachments/assets/a46e8fde-ce80-4196-a3e5-6d93aa502da8" width=50%>
 
 
-#### 📊 Modelo (Model)
+#### 📙 Modelo (Model)
 
-El **Modelo **es la **"traducción"** de la situación real a la estructura cuadriculada que necesita un ordenador. Vamos a romper todo en cachitos masticables.  
+El **Modelo** es la **"traducción"** de la situación real a la estructura cuadriculada que necesita un ordenador. Vamos a romper todo en cachitos masticables.  
 Un buen modelado de la realidad es súper importante: _es la base de todo lo particular para nuestra app_.
 
 > En este caso, en cuanto hice un buen modelo del vampiro me dio juego para meter muchas cosas nuevas y muy útiles, como los duelos de medianoche, las retiradas.  
@@ -115,7 +117,7 @@ Un buen modelado de la realidad es súper importante: _es la base de todo lo par
 
 Al modelar debemos "traducir" dos partes esenciales: La información y lo que hacemos con ella.
 
-##### Base de Datos
+##### 📊 Base de Datos
 
 La **base de datos** es donde se almacenan los datos que la aplicación necesita para funcionar.
 
@@ -133,11 +135,9 @@ La pregunta es: **¿Cómo los guardamos?**
 
 `Veremos más info sobre BBDD relacionales y no relacionales en la página dedicada a ello.`
 
-##### Lógica de Negocio
+##### 📐 Lógica de Negocio
 
-Podemos decir que lógica y toma de decisiones son esencialmente lo mismo.
-
-La lógica de negocio recoge el "¿Qué hacemos?" con toda la información que hemos guardado.
+La **lógica de negocio** recoge el **"¿Qué hacemos?"** con toda la información que hemos guardado.
 
 > Hacemos nuestra app con un fin concreto: el Vampiro es una app web hecha para gestionar el juego del Vampiro en el chami.
 > La lógica de negocio serán todas las decisiones inspiradas en eso. Son únicas para nuestra app.
@@ -146,23 +146,25 @@ La lógica de negocio recoge el "¿Qué hacemos?" con toda la información que h
 >
 > Si alguien hace llegar el mensaje de que ha muerto en el vampiro:
 >
-> - En su info de jugador cambiamos su estado de vivo a muerto -> En la casilla "vivo" le ponemos un `0` en vez de un `1`.  
+> - En su info de jugador cambiamos su estado de vivo a muerto
 > - Envíamos un correo electrónico cuyo mensaje sea "has muerto".
 > - Le damos a su asesino su siguiente víctima y le avisamos por correo de quién es.
 >
 
-#### Vista (View)
+#### 📗 Vista (View)
 
 La Vista es la parte de la aplicación con la que interactúa el usuario, mostrando datos y enviando acciones al controlador.
 
-##### Interfaz de Usuario (UI)
+##### 👯 Interfaz de Usuario (UI)
 
 Elementos visuales y de interacción como botones, menús, formularios, ventanas y gráficos.
 > Es importante plantearla bien, ya que afecta de forma directa a la experiencia de usuario: es lo único que ven. Por eso hay expertos unicamente en UX/UI (User-Experience, User-Interface).
 
+![image](https://github.com/user-attachments/assets/6320dc9d-9cee-4318-be2a-d3337c1e2f81)
+
 `Veremos más info sobre las tecnologías implicadas en esta página y en otra dedicada solo a tecnologías de apps web.`
 
-##### Lógica de Pantalla
+##### 📐 Lógica de Pantalla
 
 La lógica específica de navegación entre páginas, actualización dinámica de la UI y la validación de formularios.
 > Si entras a la página de tu usuario:
@@ -172,18 +174,19 @@ La lógica específica de navegación entre páginas, actualización dinámica d
 > - Si tú ahí aprietas algún botón para, digamos, cambiar tu foto de perfil, lo hace llegar al controlador para que le diga qué pantalla de ajustes mostrarte y con qué información.
 >
 
-#### Controlador (Controller)
+#### 📕 Controlador (Controller)
 
 El Controlador actúa como intermediario entre el modelo y la vista.  
 Procesa las entradas del usuario, llama a los servicios (la lógica que actualiza la BBDD) del modelo y selecciona la vista adecuada para mostrar la respuesta.  
 
-##### Lógica de Aplicación
+##### 📐 Lógica de Aplicación
 
 La lógica que es más un trámite informático que algo particular de nuestra app.
 
-> Mientras que rechazar una solicitud porque el nombre no es el correcto el lógica de negocio, rechazarlo poruqe ha entrado un dato tipo número entero en vez de tipo texto es lógica de aplicación.
-> La acción de enviar un correo electrónico que informa de que has muerto es de negocio, pero darle a la información un formato JSON y enviarlo usando el protocolo SMTP es lógica de aplicación.
-> Si fuese un formulario sobre tomates la primera condición cambiaría pero la segunda no. Si fuese un correo sobre la universidad lo primero cambiaría pero lo segundo no.
+> Mientras que rechazar una solicitud porque el **nombre no es el correcto** el **lógica de negocio**, rechazarlo porque ha entrado un _dato tipo número entero_ en vez de tipo texto es _lógica de aplicación_.  
+> Si fuese un formulario sobre tomates la primera condición cambiaría pero la segunda no.  
+> La acción de enviar un correo electrónico que **informa de que has muerto** es de negocio, pero darle a la información un _formato JSON y enviarlo_ usando el protocolo SMTP es lógica de aplicación.  
+> Si fuese un correo sobre la universidad lo primero cambiaría pero lo segundo no.
 
 Decir que es la lógica que coordina las interacciones entre Vista y Modelo me parece una definición incompleta/errónea aunque se puede oír así.
 Incluye tareas que no son del modelo ni la vista como:
@@ -199,7 +202,7 @@ Incluye tareas que no son del modelo ni la vista como:
 
 `Esto es programación. Saber el lenguaje que usas y saber leer la documentación de las librerías que importas.`
 
-##### API (Interfaz de Programación de Aplicaciones)
+##### 🔭 API (Interfaz de Programación de Aplicaciones)
 
 El mundo está lleno de apps y código, e Internet nos facilita mucho el acceso a este.
 Tenemos disponibles APIs.
@@ -209,17 +212,20 @@ Podemos entender un API como una especie de idioma para que apps se comuniquen e
 > Tu app necesita algo así que habla con recepción/atención al cliente. No puede acceder directamente al interior del edificio y ver todo lo que hay dentro; pero sí hay una serie de servicios que se le ofertan. Para conseguirlos debe rellenar un formulario específico correctamente o no sabrán qué quiere.
 
 Con el término API nos referimos tanto a las posibles interacciones que hay como a su formato.  
+<img src="https://github.com/user-attachments/assets/f547587e-4175-49e7-986f-c4f4cb42f55f" width=35%>
 
 `Veremos más info sobre APIs en la página dedicada a ello.`
 
-##### Servicios de Red
+##### 🎣 Servicios de Red
 
 Los servicios de red permiten que la aplicación se comunique con otros sistemas y servicios a través de redes locales e internet.
 Los servicios de red son esenciales para aplicaciones que dependen de recursos externos o que necesitan interactuar con otros sistemas.
 
+<img src="https://github.com/user-attachments/assets/b3a10df9-9dbe-4f74-a2f1-cd5ee7e31061" width=35%>
+
 `Veremos más info sobre Redes e Internet en la siguiente página.`
 
-##### Gestión de Estado
+##### 🍻 Gestión de Estado
 
 La gestión de estado se refiere a cómo la aplicación maneja y mantiene la información (no solo la del modelo) a lo largo del tiempo.
 
@@ -234,31 +240,35 @@ Esto incluye:
 
 `Veremos más info sobre Gestión de Estado en la página dedicada a ello.`
 
-##### Seguridad
+##### 👮 Seguridad
 
 Todo lo que sea protección de la información y procesos. Que no allá accesos no autorizados, que no se puedan filtrar datos, o que si se filtran no se puedan descifrar.
 
+<img src="https://github.com/user-attachments/assets/23a6ed13-cd36-4978-b997-8e89a8a66ea4" width=35%>
+
 `Veremos más info sobre Seguridad en la página dedicada a ello.`
 
-### Otros modelos
+### 🌳 Otros modelos
 
 Aún habiendo explicado ya partes principales de una app, veamos otros modelos superficialmente para entender el contexto de las aplicaciones y como las que desarrollemos encajan en él.
 
-#### Monolítica
+#### 🐖 Monolítica
 
 La arquitectura monolítica es un enfoque en el que toda la aplicación se construye y despliega como una única unidad. Todos los componentes de la aplicación están interconectados y se ejecutan en un solo proceso.
 
 > El Vampiro es una aplicación monolítica.
 Es más sencillo a la hora de desarrollarla y desplegarla, pero complica la escalabilidad y hace que un fallo en un componente pueda hacer que falle todo.
 
-#### Microservicios
+#### 🐐 Microservicios
 
 La arquitectura de microservicios divide la aplicación en pequeños servicios independientes que se comunican entre sí a través de APIs. Cada servicio se encarga de una funcionalidad específica y puede ser desarrollado, desplegado y escalado de manera independiente.
 
 > Netflix tiene una red inmensa de microservicios.
 Requiere mucho más trabajo de diseño pero hace la actualización de recursos más segura y facilita inmensamente la escalabilidad.
 
-#### Serverless
+![image](https://github.com/user-attachments/assets/72c4b4e9-05f1-461f-b719-1bb2c4ce4017)
+
+#### 🐌 ¿Y entonces qué es una app Serverless?
 
 Este es un tema muy popular últimamente.
 
@@ -284,82 +294,90 @@ _Ejemplo: Azure Functions._
 
 _Ejemplo: Azure App Service._
 
+<img src="https://github.com/user-attachments/assets/30f8fbec-ea7b-4807-abbf-a3c46ad08f76" width=50%>
+<img src="https://github.com/user-attachments/assets/64009c37-506f-4f67-9d37-bfcf44231c84" width=50%>
+
 ---
 
-### Front vs Back
+### 🌓 Front vs Back
 
 Otra forma de ver una aplicación web es distinguir Frontend y Backend.  
 
 > Generalmente encuentras mucho diseñador gráfico y profesional de UX/UI en el frontend mientras que el backend es un campo de ingenieros de software.
 
-### FrontEnd
+### 🌕 FrontEnd
 
 El FrontEnd es la parte de la aplicación que interactúa directamente con el usuario. Incluye todo lo que ves y tocas en la pantalla.  
 _La Vista que hemos mencionado antes._
 
-### BackEnd
+### 🌑 BackEnd
 
 El BackEnd es la parte de la aplicación que maneja la lógica de negocio, la base de datos y la comunicación con otros sistemas.  
 _Una combinación de Modelo y Controlador._
 
-## Lenguajes y Frameworks
+## 📧 Lenguajes y Frameworks
 
-### Definiciones
+### 💡 Definiciones
 
-#### Lenguaje de Marcado
+#### 📢 Lenguaje de Marcado
 
 Un **lenguaje de marcado** es un sistema para anotar un texto. Utilizando etiquetas, nos permite añadir información sobre su estructura y el significado de su contenido.  
 
 _En el contexto de la web, HTML (HyperText Markup Language) se utiliza para estructurar el contenido de las páginas web._
 
-#### Lenguaje de Estilo
+#### 📢 Lenguaje de Estilo
 
 Un **lenguaje de estilo** describe la presentación de un documento escrito en un lenguaje de marcado.  
 
 _CSS (Cascading Style Sheets) se utiliza para diseñar la apariencia de las páginas web, incluyendo colores, fuentes y disposición._
 
-#### Lenguaje de Programación
+#### 📢 Lenguaje de Programación
 
-Un **lenguaje de programación** es un conjunto de instrucciones que un ordenador puede entender y **ejecutar**.
+Un **lenguaje de programación** es un conjunto de instrucciones que un ordenador puede entender y **ejecutar**.  
+
 _JavaScript es un lenguaje de programación utilizado para añadir interactividad a las páginas web._
 
-#### Biblioteca
+#### 📢 Biblioteca
 
-Una **biblioteca** es una **colección de funciones y procedimientos** reutilizables que los desarrolladores reaprovechan para realizar tareas comunes.
+Una **biblioteca** es una **colección de funciones y procedimientos** reutilizables que los desarrolladores reaprovechan para realizar tareas comunes.  
+
 _React es una biblioteca de JavaScript para construir interfaces de usuario interactivas._
 
-#### Framework
+#### 📢 Framework
 
-Un **framework** es una **estructura de software** reutilizable que proporciona una **base** sobre la cual se puede construir y desarrollar aplicaciones generalmente monolíticas, proporcionando una solución todo en uno a las necesidades de una app completa.
+Un **framework** es una **estructura de software** reutilizable que proporciona una **base** sobre la cual se puede construir y desarrollar aplicaciones generalmente monolíticas, proporcionando una solución todo en uno a las necesidades de una app completa.  
+
 _Angular y Vue.js son frameworks de JavaScript para construir aplicaciones web robustas y escalables._
 
-Un framework progresivo está diseñado para ser adoptado poco a poco (a diferencia de uno normal que debes adoptar completo desde el inicio). Esto significa que puedes empezar utilizando solo una parte e ir añadiendo funcionalidades a medida que las necesites.
+> Un framework progresivo está diseñado para ser adoptado poco a poco (a diferencia de uno normal que debes adoptar completo desde el inicio). Esto significa que puedes empezar utilizando solo una parte e ir añadiendo funcionalidades a medida que las necesites.
 
-#### Microframework
+#### 📢 Microframework
 
-Un **microframework** es un **tipo de framework que es más ligero y minimalista**. Proporciona solo las **funcionalidades básicas** necesarias para construir aplicaciones, permitiendo a los desarrolladores añadir solo los componentes que necesitan.
+Un **microframework** es un **tipo de framework que es más ligero y minimalista**. Proporciona solo las **funcionalidades básicas** necesarias para construir aplicaciones, permitiendo a los desarrolladores añadir solo los componentes que necesitan.  
+
 _Express.js y Flask son ejemplos de microframeworks._
 
-#### Entorno de Ejecución
+#### 📢 Entorno de Ejecución
 
-Un lenguaje de programación requiere de más elementos para que el código actúe como una serie de instrucciones que activen procesos en el ordenador. Debe ejecutarse en un **ENTORNO DE EJECUCIÓN** que contenga un compilador, un intérprete, librerías propias del lenguaje... La definición de qué lo constituye exactamente es compleja.
+Un lenguaje de programación requiere de más elementos para que el código actúe como una serie de instrucciones que activen procesos en el ordenador. Debe ejecutarse en un **ENTORNO DE EJECUCIÓN** que contenga un compilador, un intérprete, librerías propias del lenguaje... La definición de qué lo constituye exactamente es compleja.  
+
 _Node.js prepara los elementos necesarios para que JavaScript, un lenguaje hecho para enriquecer documentos HTML, pueda ejecutarse en un servidor y utilizarse en el backend._
 
-### Aplicaciones de Escritorio
+### 💿 Aplicaciones de Escritorio
 
 | Lenguaje   | Usado para aplicaciones...                       |
 |------------|--------------------------------------------------|
 | C++        | de alto rendimiento.                             |
 | Java       | multiplataforma.                                 |
 
-### Aplicaciones Móviles
+### 📱 Aplicaciones Móviles
 
 | Lenguaje   | Usado para aplicaciones...                       |
 |------------|--------------------------------------------------|
 | Swift      | iOS.                                             |
 | Kotlin     | Android.                                         |
 
-### Aplicaciones Web
+### 📡 Aplicaciones Web
 
 #### Lenguajes de Marcado, Estilo y Programación (Frontend)
 
@@ -406,11 +424,14 @@ Proporciona una interfaz gráfica intuitiva por lo que se puede añadir y editar
 >
 > Nosotros estamos hablando de hacer la app nosotros mismos, con un Framework para no empezar de cero, pero programarla nosotros.
 
-## Ciclo de Vida de una Aplicación
+## 🌌 Ciclo de Vida de una Aplicación
 
 Con Ciclo de vida nos referimos a todas las fases por las que pasa una aplicación en su proceso de creación.
 
-### Desarrollo
+![image](https://github.com/user-attachments/assets/911f7a97-7534-4de5-981e-083d2ff3c4b8)
+
+
+### 🌜 Desarrollo
 
 Donde se crea la aplicación.
 
@@ -425,7 +446,7 @@ Donde se crea la aplicación.
 2. **Integración:**  
     Si el diseño era bueno habremos creado la app de forma modular, cada cosa de forma ordenada en su lugar. Aquí hay que hacer que todas las partes de la app funcionen bien juntas y que interactuen bien con la base de datos, servicios internos, otros sistemas...
 
-### Pruebas
+### 🌞 Pruebas
 
 Donde comprobamos que todo funciona como debería.
 Se pueden diseñar pruebas sin ver cómo se ha implementado una función, por eso a menudo probadores y desarrolladores trabajan en paralelo. Si tienes un algoritmo, sabes cuál debería ser la salida en base a una entrada, eso es lo que comprobaremos, sin ver exactamente cómo se hace por dentro.
@@ -444,7 +465,7 @@ Se pueden diseñar pruebas sin ver cómo se ha implementado una función, por es
 > Es muy importante probar todo. Tanto como el desarrollo.
 > Soy una hipócrita y por prisas probé todo a lo bruto, pero hay que programar tests.
 
-### Despliegue
+### 🌍 Despliegue
 
 Disponibilitamos la aplicación a usuarios.
 
@@ -457,7 +478,7 @@ Disponibilitamos la aplicación a usuarios.
 4. **Verificación:**
    Ahora que hemos puesto la app a funcionar en otro sitio y con otra configuración, nos aseguramos de que funciona como debería.
 
-### Mantenimiento
+### ⛅ Mantenimiento
 
 Mantenemos la app en funcionamiento e incluso la vamos mejorando con el tiempo.
 > Estas si quieres no acaban nunca
@@ -467,7 +488,7 @@ Mantenemos la app en funcionamiento e incluso la vamos mejorando con el tiempo.
 3. Monitoreo y Soporte: Hay que hacer un seguimiento de la app, su disponibilidad y rendimiento además de ofrecer soporte técnico a los usuarios.
 4. Gestión de la seguridad: El mundo de la seguridad es constantemente cambiante. Es importante revisarla e introducir mejoras y parches para protecger la app de vulnerabilidades y amenazas.
 
-## Conclusión
+## :octocat: Conclusión
 
 Esta página ha tocado por encima lo que conforma una aplicación y su creación, detallando un poco más lo correspondiente a las aplicaciones web. Aún así, ahondaremos más en los conceptos importantes para desarrollar y desplegar una app web en las siguientes páginas de la wiki.
 
