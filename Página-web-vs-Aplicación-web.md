@@ -32,7 +32,7 @@ Te dejo ejemplos de cada una por si ayuda a distinguir un poco la esencia de cad
 
 - Hay páginas web estilo blog confusas, porque están hechas con un gestor de contenido.  
     `Ejemplo: Wordpress` 
-    > Efectivamente Wordpress es una aplicación web, pero no tiene nada que ver con una app desarrollada desde cero. Esos me parecen casos confusos.
+    > Efectivamente Wordpress es una aplicación web, pero no tiene nada que ver con una app desarrollada desde cero. Por eso entra en mi categoría de casos confusos.
 
 
 ## Conclusión
