@@ -27,8 +27,11 @@ Con estos servicios hablamos de:
 
 ### 🛠️ Controladores (Drivers)
 
-Los controladores son programas generalmente desarrollados por el fabricante de un dispositivo. Sin embargo, si se usa un estándar publicado al hacer la electrónica se pueden usar drivers ya desarrollados por otras compañías, como Microsoft.  
-Es el único software que "sabe comunicarse" con el hardware de un dispositivo, permitiendo que SO y aplicaciones interactúen con impresoras, tarjetas gráficas, discos duros... Aún así también calificamos de controladores a otros tipos de software que se ejecutan en modo kernel (sin ninguna restricción a los recursos del ordenador) sin llegar a interactuar con el Hardware. Pero no vamos a entrar en detalle en eso.
+Los **controladores **son programas generalmente **desarrollados por el fabricante de un dispositivo**.
+
+> Sin embargo, si se usa un estándar publicado al hacer la electrónica se pueden usar drivers ya desarrollados por otras compañías, como Microsoft.  
+
+Es el único **software que "sabe comunicarse" con el hardware** de un dispositivo, permitiendo que SO y aplicaciones interactúen con impresoras, tarjetas gráficas, discos duros... _Aún así también calificamos de controladores a otros tipos de software que se ejecutan en modo kernel (sin ninguna restricción a los recursos del ordenador) sin llegar a interactuar con el Hardware. Pero no vamos a entrar en detalle en eso_.
 
 ![Diagrama de un controlador](https://learn.microsoft.com/es-es/windows-hardware/drivers/gettingstarted/images/whatisadriver01.png)
 
@@ -36,7 +39,7 @@ Es el único software que "sabe comunicarse" con el hardware de un dispositivo, 
 
 ### 🧰 Utilidades del Sistema
 
-Las utilidades del sistema son programas que realizan tareas de mantenimiento y gestión del sistema operativo. Suelen funcionar en segundo plano y tener una interfaz más técnica orientada a administradores del sistema. Interactúan muy directamente con el Sistema Operativo y pueden modificar configuraciones del sistema.
+Las **utilidades del sistema** son programas que realizan tareas de **mantenimiento y gestión del sistema operativo**. Suelen funcionar en _segundo plano_ y tener una _interfaz más técnica_ orientada a administradores del sistema. Interactúan muy directamente con el Sistema Operativo y pueden modificar configuraciones del sistema.
 
 **Ejemplos:**  
 `Antivirus y Antimalware`, `Herramientas de Limpieza de Disco`, `Programas de Copia de Seguridad`, `Monitores del Rendimiento del Sistema`.
@@ -46,7 +49,7 @@ Las utilidades del sistema son programas que realizan tareas de mantenimiento y 
 
 ### 📱 Aplicaciones
 
-Las aplicaciones son programas diseñados para realizar tareas centradas en proporcionar funcionalidades adicionales y específicas **para el usuario**. Tienen una interfaz/presentación dirigida al público general. Su propósito no está relacionado al ordenador en sí sino a usarlo de herramienta para cumplir otra función como:
+Las **aplicaciones** son programas diseñados para realizar tareas centradas en proporcionar funcionalidades adicionales y específicas **para el usuario**. Tienen una _interfaz/presentación dirigida al público general_. Su propósito no es para ordenador en sí sino de cara al usuario, para usar el dispositivo como herramienta para cumplir otra función como:
 
 - Escribir documentos
 - Navegar por internet
@@ -103,8 +106,8 @@ Este modelo divide una aplicación en tres componentes principales: Modelo, Vist
 
 #### 📊 Modelo (Model)
 
-El Modelo es la "traducción" de la situación real a la estructura cuadriculada que necesita un ordenador. Vamos a romper todo en cachitos masticables.  
-Un buen modelado de la realidad es súper importante: es la base de todo lo particular para nuestra app.
+El **Modelo **es la **"traducción"** de la situación real a la estructura cuadriculada que necesita un ordenador. Vamos a romper todo en cachitos masticables.  
+Un buen modelado de la realidad es súper importante: _es la base de todo lo particular para nuestra app_.
 
 > En este caso, en cuanto hice un buen modelo del vampiro me dio juego para meter muchas cosas nuevas y muy útiles, como los duelos de medianoche, las retiradas.  
 > También ayudó a encontrar errores más fácilmente, ya que los conceptos quedaban muy aislados y podías ver exactamente cuál fallaba.  
@@ -114,9 +117,9 @@ Al modelar debemos "traducir" dos partes esenciales: La información y lo que ha
 
 ##### Base de Datos
 
-La base de datos es donde se almacenan los datos que la aplicación necesita para funcionar.
+La **base de datos** es donde se almacenan los datos que la aplicación necesita para funcionar.
 
-La pregunta es: ¿Cómo los guardamos?
+La pregunta es: **¿Cómo los guardamos?**
 > En un negocio...
 > Podemos hacer una tabla de:
 >
