@@ -1,21 +1,26 @@
 # 📋 Índice
 
-- [Bienvenida](Home)
-
 ## Introducción
+- [Bienvenida](Home)
+- Guía para NO matados
+
+## El juego
 - [Sobre el Juego](el-juego)
-- [Sobre Internet](sobre-la-Web)
+- Ambientación e ideas
 
 ## Desarrollo de Aplicaciones Web
 - [Presentación de la sección](presentación-del-desarrollo-de-apps-web)
-- [Introducción](introducción-al-desarrollo-de-apps-web)
+### Introducción
+- [**Aplicaciones** web](Introducción:-Aplicaciones)
+- [Aplicaciones **web**](sobre-la-Web)
 ### Configuración de entorno
 - [Configura el entorno virtual](entorno-virtual)
 - [Linters y control de calidad](linters-y-herramientas-de-control-de-calidad-de-codigo)
 ### Arquitectura de Aplicaciones Web
 ### Tecnologías de Desarrollo Web
 ### Bases de Datos y APIs
-
+### Despliegue
+- [¿Qué es Docker?](Virtualización,-contenedores-y-Docker)
 
 
 ## La aplicación del Vampiro
