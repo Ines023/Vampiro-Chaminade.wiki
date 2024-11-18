@@ -13,6 +13,7 @@
 ### Introducción
 - [**Aplicaciones** web](https://github.com/Ines023/Vampiro-Chaminade/wiki/Introducci%C3%B3n:-Aplicaciones)
 - [Aplicaciones **web**](sobre-la-Web)
+- [Página web vs Aplicaciones web](https://github.com/Ines023/Vampiro-Chaminade/wiki/P%C3%A1gina-web-vs-Aplicaci%C3%B3n-web)
 ### Configuración de entorno
 - [Configura el entorno virtual](entorno-virtual)
 - [Linters y control de calidad](linters-y-herramientas-de-control-de-calidad-de-codigo)
