@@ -80,7 +80,7 @@ Según dónde se ejecutan:
     `Instagram` y `Spotify`.
 
 - **🌐 Aplicaciones Web:**  
-    Se ejecutan en un navegador web.  
+    Se accede en un navegador web, aunque parte de la app se ejecuta en un servidor remoto (la nube).  
     _(Los navegadores pueden ser apps de escritorio o móviles)_  
     **Ejemplos:**  
     `Gmail` y `Facebook`.
@@ -204,10 +204,14 @@ Incluye tareas que no son del modelo ni la vista como:
 
 ##### 🔭 API (Interfaz de Programación de Aplicaciones)
 
-El mundo está lleno de apps y código, e Internet nos facilita mucho el acceso a este.
-Tenemos disponibles APIs.
+¿Recuerdas la UI de antes? En concreto GUI (Graphic User Interface).
+Pues esto es lo opuesto. Interactúas con una app, sí, pero con código.
 
-Podemos entender un API como una especie de idioma para que apps se comuniquen entre ellas.
+El mundo está lleno de apps y código, y como podrás intuir el público objetivo no siempre es el usuario promedio.
+A veces hay empresas que hostean en un servidor una app y te dicen cómo preguntarle cosas y qué te va a responder. Nos ofrecen esa interfaz, esa forma de interactuar con la app, pero ahora de programación.
+
+O ejecutas un protocolo tal cual en la terminal o (normalmente) lo hace automáticamente otra app.
+Por eso podemos entender un API como una especie de idioma para que apps se comuniquen entre ellas.
 > Puedes entender cada app como un edificio público con mucha gente trabajando dentro.
 > Tu app necesita algo así que habla con recepción/atención al cliente. No puede acceder directamente al interior del edificio y ver todo lo que hay dentro; pero sí hay una serie de servicios que se le ofertan. Para conseguirlos debe rellenar un formulario específico correctamente o no sabrán qué quiere.
 
@@ -227,7 +231,7 @@ Los servicios de red son esenciales para aplicaciones que dependen de recursos e
 
 ##### 🍻 Gestión de Estado
 
-La gestión de estado se refiere a cómo la aplicación maneja y mantiene la información (no solo la del modelo) a lo largo del tiempo.
+La gestión de estado se refiere a cómo la aplicación maneja y mantiene la información a lo largo del tiempo.
 
 Esto incluye:
 
@@ -242,7 +246,7 @@ Esto incluye:
 
 ##### 👮 Seguridad
 
-Todo lo que sea protección de la información y procesos. Que no allá accesos no autorizados, que no se puedan filtrar datos, o que si se filtran no se puedan descifrar.
+Todo lo que sea protección de la información y procesos. Que no haya accesos no autorizados, que no se puedan filtrar datos, o que si se filtran no se puedan descifrar.
 
 <img src="https://github.com/user-attachments/assets/23a6ed13-cd36-4978-b997-8e89a8a66ea4" width=35%>
 
@@ -254,12 +258,16 @@ Aún habiendo explicado ya partes principales de una app, veamos otros modelos s
 
 #### 🐖 Monolítica
 
+Según cómo organizamos y desplegamos el código de la app.
+
 La arquitectura monolítica es un enfoque en el que toda la aplicación se construye y despliega como una única unidad. Todos los componentes de la aplicación están interconectados y se ejecutan en un solo proceso.
 
 > El Vampiro es una aplicación monolítica.
 Es más sencillo a la hora de desarrollarla y desplegarla, pero complica la escalabilidad y hace que un fallo en un componente pueda hacer que falle todo.
 
 #### 🐐 Microservicios
+
+Según cómo organizamos y desplegamos el código de la app.
 
 La arquitectura de microservicios divide la aplicación en pequeños servicios independientes que se comunican entre sí a través de APIs. Cada servicio se encarga de una funcionalidad específica y puede ser desarrollado, desplegado y escalado de manera independiente.
 
@@ -420,7 +428,7 @@ Proporciona una interfaz gráfica intuitiva por lo que se puede añadir y editar
 
 `Otros ejemplos de CMS: Joompla y Drupal también basados en PHP`
 
-> En resumen, es una aplicación ya hecha que descargas y ejecutas en un servidor. Necesitas tener PHP instalado, una base de datos (comunmente MySQL), es recomendable phpmyadmin para interactuar con la BBDD. Y una vez ha empezado a funcionar un usuario que so sabe programar puede hacerse una web estilo blog con la interfaz gráfica.
+> En resumen, es una aplicación ya hecha que descargas y ejecutas en un servidor. Necesitas tener PHP instalado, una base de datos (comunmente MySQL), es recomendable phpmyadmin para interactuar con la BBDD. Y una vez ha empezado a funcionar un usuario que no sabe programar puede hacerse una web estilo blog con la interfaz gráfica.
 >
 > Nosotros estamos hablando de hacer la app nosotros mismos, con un Framework para no empezar de cero, pero programarla nosotros.
 
@@ -438,13 +446,13 @@ Donde se crea la aplicación.
 **Etapas:**
 
 1. **Requisitos:**  
-    Aquí analizamos el problema que nos solucionará la app. ¿Qué necesitan el usuario y el sistema? ¿Qué funcionalidades debe tener la aplicación y cómo debe comportarse?
+    Aquí analizamos el problema que nos solucionará la app. ¿Qué necesita el usuario?¿Qué funciones debe tener la app? ¿Cómo debe comportarse?
 2. **Diseño:**  
-    Aquí planteamos de la arquitectura de la aplicacion. Modelamos la realidad, traducimos de algo abstracto a algo cuadriculado. Diseñamos la estructura de datos, la lógica de negocio y la interfaz de usuario. Se elaboran diagramas y modelos para guiar el desarrollo.
+    Dejamos el mundo de ideas felices y hacemos un esquema real de la arquitectura de la aplicación. Todo tiene que ser cuadriculado, así que modelamos lo abstracto de la realidad a cachitos controlables. Diseñamos la estructura de datos, la lógica de negocio y la interfaz de usuario. Se elaboran diagramas y modelos para guiar el desarrollo.
 1. **Implementación:**  
-    Escribímos el código en sí. Antes hemos diseñado los algoritmos, ahora escogemos un lenguaje de programación y un framework y a escribir línea tras línea según se haya diseñado
+    Escribímos el código en sí. Antes hemos diseñado los algoritmos, ahora escogemos un lenguaje de programación tal vez un framework, y a hacerlo realidad línea a línea.
 2. **Integración:**  
-    Si el diseño era bueno habremos creado la app de forma modular, cada cosa de forma ordenada en su lugar. Aquí hay que hacer que todas las partes de la app funcionen bien juntas y que interactuen bien con la base de datos, servicios internos, otros sistemas...
+    Si el diseño era bueno habremos creado la app de forma modular, cada cosa de forma ordenada en su lugar. Aquí hay que hacer que todas las partes de la app funcionen bien juntas y que interactúen bien con la base de datos, servicios internos, otros sistemas...
 
 ### 🌞 Pruebas
 
@@ -456,7 +464,7 @@ Se pueden diseñar pruebas sin ver cómo se ha implementado una función, por es
 1. Pruebas Unitarias:  
    "Los componentes individuales funcionan correctamente". Hacemos pruebas de CADA método.
 2. Pruebas de Integración:  
-   "Los módulos y sistemas interactuan correctamente". Comprobamos que los componentes que hemos integrado se comportan como deberían al trabajar juntos.
+   "Los módulos y sistemas interactúan correctamente". Comprobamos que los componentes que hemos integrado se comportan como deberían al trabajar juntos.
 3. Pruebas de Sistema:  
    "La app funciona correctamente". Cumple requisitos funcionales (usabilidad) y no funcionales (rendimiento, seguridad).
 4. Pruebas de Aceptación:  
@@ -474,7 +482,7 @@ Disponibilitamos la aplicación a usuarios.
 2. **Implementamos:**
    Transferimos el código desde el entorno en el que estábamos desarrollando al de producción. _(Compilamos el código, configuramos los servidores, instalamos dependencias)_
 3. **Configuración:**
-   Añadimos configuraciones específicas del entrorno de producción _(Variables de entorno, configuraciones de red, ajustes de seguridad)_
+   Añadimos configuraciones específicas del entorno de producción _(Variables de entorno, configuraciones de red, ajustes de seguridad)_
 4. **Verificación:**
    Ahora que hemos puesto la app a funcionar en otro sitio y con otra configuración, nos aseguramos de que funciona como debería.
 
@@ -483,10 +491,10 @@ Disponibilitamos la aplicación a usuarios.
 Mantenemos la app en funcionamiento e incluso la vamos mejorando con el tiempo.
 > Estas si quieres no acaban nunca
 
-1. Corrección de errores: Cuando se identidifique o se informe de un problema (bugs, problemas de rendimiento se sacarán parches para solucionarlo.
+1. Corrección de errores: Cuando se identifique o se informe de un problema (bugs, problemas de rendimiento se sacarán parches para solucionarlo.
 2. Actualizaciones y mejoras: Una vez se está en modo producción se pueden seguir añadiendo funcionalidades y mejoras basadas en nuevas necesidades o sugerencias de los usuarios.
 3. Monitoreo y Soporte: Hay que hacer un seguimiento de la app, su disponibilidad y rendimiento además de ofrecer soporte técnico a los usuarios.
-4. Gestión de la seguridad: El mundo de la seguridad es constantemente cambiante. Es importante revisarla e introducir mejoras y parches para protecger la app de vulnerabilidades y amenazas.
+4. Gestión de la seguridad: El mundo de la seguridad es constantemente cambiante. Es importante revisarla e introducir mejoras y parches para proteger la app de vulnerabilidades y amenazas.
 
 ## :octocat: Conclusión
 
